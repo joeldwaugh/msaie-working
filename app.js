@@ -2,3 +2,4 @@ console.log("Hello, world!");
 alert("This is a test alert.");
 console.log("This is a test log message.");
 console.log("This is another test message.");
+console.log("This is a test message M3.");
